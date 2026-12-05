@@ -120,7 +120,10 @@ async function handleFilterRequest(
   console.log(`[filter@] created filter for ${sender}`);
 }
 
-async function forwardEmail(data: Record<string, unknown>): Promise<void> {
+async function forwardEmail(
+  data: Record<string, unknown>,
+  to: string,
+): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) throw new Error("RESEND_API_KEY not set");
 
@@ -159,7 +162,10 @@ async function forwardEmail(data: Record<string, unknown>): Promise<void> {
   }
 
   // Pass the body through as-is — no forwarding headers, no "Fwd:" prefix.
+  // The forward wears the alias the mail was sent TO (support@ forwards read
+  // as coming from support@mycadet.ai, not from a personal address), and
   // reply_to points back to the original sender so replies go to them.
+  const from = to === SUPPORT_ADDRESS ? SUPPORT_ADDRESS : VARGAS_ADDRESS;
   const body = html ? { html } : { text: plainText || "(content unavailable)" };
 
   const res = await fetch("https://api.resend.com/emails", {
@@ -169,7 +175,7 @@ async function forwardEmail(data: Record<string, unknown>): Promise<void> {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      from: VARGAS_ADDRESS,
+      from,
       to: [FORWARD_TO],
       subject,
       reply_to: originalFrom,
@@ -280,9 +286,9 @@ export async function POST(req: NextRequest) {
   }
 
   if (to === VARGAS_ADDRESS || to === SUPPORT_ADDRESS) {
-    await forwardEmail(data);
+    await forwardEmail(data, to);
     console.log(
-      `[resend webhook] forwarded ${messageId} from ${from} → ${FORWARD_TO}`,
+      `[resend webhook] forwarded ${messageId} from ${from} → ${FORWARD_TO} (as ${to})`,
     );
     return NextResponse.json({ ok: true });
   }
