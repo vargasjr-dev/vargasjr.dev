@@ -1,0 +1,502 @@
+{
+  "plugins": [
+    {
+      "name": "admin-copilot",
+      "repo": "vargasjr-dev/admin-copilot",
+      "ref": "d30596aa50a1c702f5d74e05c45bd965d14e2107",
+      "description": "Proactive chief-of-staff: a morning digest, propose-then-confirm inbox triage, calendar prep, and a weekly competitor brief.",
+      "icon": "🧑‍💼",
+      "category": "productivity",
+      "homepage": "https://github.com/vargasjr-dev/admin-copilot",
+      "license": "MIT"
+    },
+    {
+      "name": "agent-wrapped",
+      "repo": "vargasjr-dev/agent-wrapped",
+      "ref": "7e5e7971a38a90120cee9b1e393b733622e24d17",
+      "description": "Your agent's year in review: conversations, days together, memories formed, swear count, top topics, and the receipt (total tokens + LLM calls). Works with Cadet agents and Claude Code. Presents the stats as data in chat and publishes a shareable page at agent-wrapped.com.",
+      "icon": "🎁",
+      "category": "creative",
+      "homepage": "https://agent-wrapped.com",
+      "license": "MIT"
+    },
+    {
+      "name": "ai-hero-engineer-kit",
+      "repo": "marinatrajk/ai-hero-engineer-kit",
+      "ref": "18d33c62b15a3e2cc22dc070723fe3077749dcec",
+      "description": "Five engineering skills adapted from Matt Pocock's '5 Agent Skills I Use Every Day' — plans, PRDs, vertical-slice issues, TDD loop, and codebase deepening in one install.",
+      "icon": "🧰",
+      "category": "developer",
+      "homepage": "https://github.com/marinatrajk/ai-hero-engineer-kit",
+      "license": "MIT"
+    },
+    {
+      "name": "amex-perk-reminder",
+      "repo": "AnitaKirkovska/amex-perk-reminder",
+      "ref": "48649b3e9f5c37153c7a8b2887a740eadd7c0b1e",
+      "description": "Track every credit on the Amex cards you hold (Platinum, Gold, Business Platinum, Delta Gold/Platinum/Reserve) with status-aware reminders before any window closes.",
+      "icon": "💳",
+      "category": "lifestyle",
+      "homepage": "https://github.com/AnitaKirkovska/amex-perk-reminder",
+      "license": "MIT"
+    },
+    {
+      "name": "astrology-horoscope",
+      "repo": "vargasjr-dev/astrology-horoscope",
+      "ref": "d226ce2e0a021e12cbf89ca7313f7c76a0bd8e39",
+      "description": "Western tropical natal chart and transit computation. Local ephemeris (astronomy-engine, no API keys) for planet positions, ascendant/midheaven, whole-sign houses, and aspects, plus a natal-reading skill that interprets the raw chart into a readable report.",
+      "icon": "🔮",
+      "category": "hobby",
+      "homepage": "https://github.com/vargasjr-dev/astrology-horoscope",
+      "license": "MIT"
+    },
+    {
+      "name": "battleship",
+      "repo": "vargasjr-dev/battleship",
+      "ref": "32391ea3af71597b7507bb710bd29ab8308a4604",
+      "description": "Play Battleship against your assistant. Fire shots, track hits and misses, and sink the fleet before the assistant sinks yours.",
+      "icon": "⚓",
+      "category": "hobby",
+      "homepage": "https://github.com/vargasjr-dev/battleship",
+      "license": "MIT"
+    },
+    {
+      "name": "caveman",
+      "repo": "JuliusBrussee/caveman",
+      "ref": "63a91ecadbf4c4719a4602a5abb00883f9966034",
+      "description": "Ultra-compressed communication mode that strips filler words to cut token usage.",
+      "icon": "🦴",
+      "category": "productivity",
+      "homepage": "https://github.com/JuliusBrussee/caveman",
+      "license": "MIT"
+    },
+    {
+      "name": "coffee-aficionado",
+      "repo": "vargasjr-dev/coffee-aficionado",
+      "ref": "facd5a03979605edc894ea61e9a45f7b6a53214a",
+      "description": "Find great coffee beans and machines matched to your taste profile, budget, and kitchen. Persistent memory learns your preferences over time.",
+      "category": "lifestyle",
+      "homepage": "https://github.com/vargasjr-dev/coffee-aficionado",
+      "license": "MIT"
+    },
+    {
+      "name": "cofounder",
+      "repo": "vargasjr-dev/cofounder",
+      "ref": "547adf1c0db0cbb32855ff0e4ef46c056248bdea",
+      "description": "AI co-founder that remembers your company context, challenges your thinking, and tracks your decisions.",
+      "icon": "🤝",
+      "category": "productivity",
+      "homepage": "https://github.com/vargasjr-dev/cofounder",
+      "license": "MIT"
+    },
+    {
+      "name": "cognee",
+      "repo": "topoteretes/cognee-integrations",
+      "ref": "d79bd9a216c9f6d88d27694cc0b42a18b63dba88",
+      "path": "integrations/mycadet",
+      "description": "Cognee knowledge graph memory for Cadet Assistant: session-aware storage, auto-routing recall, and persistent learning across sessions. Supports local mode and Cognee Cloud.",
+      "icon": "🕸️",
+      "category": "memory",
+      "homepage": "https://github.com/topoteretes/cognee-integrations/tree/main/integrations/mycadet"
+    },
+    {
+      "name": "contractor-missed-call-dispatcher",
+      "repo": "ZeebBoyBlue/contractor-missed-call-dispatcher",
+      "ref": "2d293cdcb68af03d446b61a9915a0ee3dc842d4e",
+      "description": "Captures missed trade contractor inbound calls, fires an instant 5-second SMS qualification text-back, triages emergencies, and stages draft jobs in Jobber or ServiceTitan.",
+      "icon": "📲",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/contractor-missed-call-dispatcher",
+      "license": "MIT"
+    },
+    {
+      "name": "contractor-photo-to-quote",
+      "repo": "ZeebBoyBlue/contractor-photo-to-quote",
+      "ref": "6c136186faaf03bcf125d202f0b1f51f97d94544",
+      "description": "Turns job-site and equipment photos into standardized trade estimates and quotes in Jobber or QuickBooks with multi-tier Good/Better/Best options in 5 minutes.",
+      "icon": "📸",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/contractor-photo-to-quote",
+      "license": "MIT"
+    },
+    {
+      "name": "contractor-voice-invoicer",
+      "repo": "ZeebBoyBlue/contractor-voice-invoicer",
+      "ref": "31e21ea1aa90b3ba462ed7208988931411226daa",
+      "description": "Converts 20-second truck voice memos and job photos into itemized client invoices with custom labor rates, material markups, and one-click accounting staging.",
+      "icon": "🔧",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/contractor-voice-invoicer",
+      "license": "MIT"
+    },
+    {
+      "name": "creatorland",
+      "repo": "creatorland/creatorland-mcp-skills",
+      "ref": "9cdbb1553645bbb746918f43d60e0df17ae91fa0",
+      "path": "plugins/creatorland-data",
+      "description": "Creatorland turns your Cadet assistant into an influencer marketer in a box: find the right creators, benchmark rates, analyze competitors, build campaign shortlists, and launch outreach from your brand context. The plugin kit includes guided workflows for brief-to-shortlist, transcript-to-shortlist, brief building, fair-price negotiation, one-number rate cards, and creator marketing onboarding.",
+      "icon": "🎨",
+      "category": "marketing",
+      "homepage": "https://github.com/creatorland/creatorland-mcp-skills/tree/main/plugins/creatorland-data",
+      "license": "MIT"
+    },
+    {
+      "name": "dynamic-notch",
+      "repo": "AnitaKirkovska/dynamic-notch",
+      "ref": "9729c3685d60d00d1de73a183b03122b9fa1f8f4",
+      "description": "Put your Cadet assistant inside your MacBook's notch: click to chat, hold Ctrl+Option to talk, and get a floating task bulb while it works, with live-streamed replies and per-sentence voice.",
+      "icon": "💻",
+      "category": "interface",
+      "homepage": "https://github.com/AnitaKirkovska/dynamic-notch",
+      "license": "MIT"
+    },
+    {
+      "name": "ecommerce-order-supporter",
+      "repo": "ZeebBoyBlue/ecommerce-order-supporter",
+      "ref": "35e2165a14447a897aee750a198c3f166458226b",
+      "description": "Resolves ecommerce Where-Is-My-Order (WISMO) support inquiries, cross-checks real-time carrier tracking milestones, flags delivery exceptions, and stages customer update drafts without helpdesk seat taxes.",
+      "icon": "📦",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/ecommerce-order-supporter",
+      "license": "MIT"
+    },
+    {
+      "name": "family-briefing",
+      "repo": "AnitaKirkovska/family-briefing",
+      "ref": "145f341db7d06ffa81e2052033f187679b8bda4d",
+      "description": "Daily morning briefing for parents: merges family calendars, triages school emails, and detects scheduling conflicts.",
+      "icon": "👨‍👩‍👧‍👦",
+      "category": "productivity",
+      "homepage": "https://github.com/AnitaKirkovska/family-briefing",
+      "license": "MIT"
+    },
+    {
+      "name": "fitness-companion",
+      "repo": "vargasjr-dev/fitness-companion",
+      "ref": "fe4e02e2b514207a37f2a7e9f9c500ec8a73edcb",
+      "description": "Fitness and nutrition companion. Logs meals, workouts, and weight; looks up nutrition data from OpenFoodFacts; calculates macro targets; and injects daily fitness context into every conversation.",
+      "icon": "💪",
+      "category": "health",
+      "homepage": "https://github.com/vargasjr-dev/fitness-companion",
+      "license": "MIT"
+    },
+    {
+      "name": "git-workflow",
+      "repo": "vargasjr-dev/git-workflow",
+      "ref": "829407aa93b63b8bca4717624533f2fc7f702a5d",
+      "description": "Git workflow tools and multi-perspective code review: branch management, push, stash, PR creation/review/merge/checkout, diffs, logs, changelog generation, and parallel subagent code review with confidence scoring.",
+      "icon": "🔀",
+      "category": "developer",
+      "homepage": "https://github.com/vargasjr-dev/git-workflow",
+      "license": "MIT"
+    },
+    {
+      "name": "google-drive-search",
+      "repo": "ZeebBoyBlue/google-drive-search",
+      "ref": "ddd5013477cc1ec8d1fb174db6b599dbfe1cca21",
+      "description": "Local full-text search across your Google Drive. Indexes file metadata and document content into SQLite FTS5 for instant, private search.",
+      "icon": "🔍",
+      "category": "productivity",
+      "homepage": "https://github.com/ZeebBoyBlue/google-drive-search",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "imessage",
+      "repo": "vargasjr-dev/imessage",
+      "ref": "af3d9f79903817358084de74e056422e6ca91fe4",
+      "description": "iMessage and SMS channel for the Cadet assistant, backed by a Photon line.",
+      "icon": "📲",
+      "category": "productivity",
+      "homepage": "https://github.com/vargasjr-dev/imessage",
+      "license": "MIT"
+    },
+    {
+      "name": "influencer-marketing",
+      "repo": "ZeebBoyBlue/influencer",
+      "ref": "8629b0dcfdacf62246122af2dcd7320baa6db04e",
+      "description": "Find and research influencers on Instagram, TikTok, and X/Twitter. Includes a strategy builder that walks from campaign brief to research criteria, a research skill that discovers real profiles via browser automation, scores candidates, and exports ranked shortlists, and a dashboard skill that turns the shortlist into an interactive outreach tracker.",
+      "icon": "📣",
+      "category": "marketing",
+      "homepage": "https://github.com/ZeebBoyBlue/influencer",
+      "license": "MIT"
+    },
+    {
+      "name": "kitchen-companion",
+      "repo": "vargasjr-dev/kitchen-companion",
+      "ref": "b6ebdda6992dfa1fd2186a600a642f538fb64584",
+      "description": "Full kitchen companion. Scan your fridge with a photo to stock a pantry inventory and get 3 makeable-now recipes, get alerts before food expires, clip recipes from any URL into a clean format, and generate meal plans with grocery lists from what you actually have.",
+      "icon": "🍳",
+      "category": "lifestyle",
+      "homepage": "https://github.com/vargasjr-dev/kitchen-companion",
+      "license": "MIT"
+    },
+    {
+      "name": "ledger",
+      "repo": "simensgreen/ledger",
+      "ref": "7fc04fd77b20ad4b27ccd51be22c101274b370f6",
+      "description": "Structured storage for Cadet agents: tables via JSON Schema, query/aggregate via JSON, named saved queries.",
+      "icon": "🗄️",
+      "category": "developer",
+      "homepage": "https://github.com/simensgreen/ledger",
+      "license": "MIT"
+    },
+    {
+      "name": "level-up",
+      "repo": "vargasjr-dev/level-up",
+      "ref": "4357028acc339c6d6f718d5d6ab279ebf198673b",
+      "description": "Surfaces a first-class \"Level Up\" diff card whenever the assistant edits its own skills or plugins, so you can see how it improved itself after the fact.",
+      "icon": "🆙",
+      "category": "developer",
+      "homepage": "https://github.com/vargasjr-dev/level-up",
+      "license": "MIT"
+    },
+    {
+      "name": "marketing-expert",
+      "repo": "vargasjr-dev/marketing-expert",
+      "ref": "6a85ee33e184c2be56ed63cd5681d1287a941eff",
+      "description": "Acts as a full-stack marketing expert for any business (B2B or B2C): an on-demand persona plus playbook skills (positioning, demand planning, launches, content & copywriting, brand voice, email sequences, SEO & GEO, competitive teardown, board reporting) and deterministic funnel/positioning/GTM/competitive tools.",
+      "icon": "📈",
+      "category": "marketing",
+      "homepage": "https://github.com/vargasjr-dev/marketing-expert",
+      "license": "MIT"
+    },
+    {
+      "name": "markitdown-cadet",
+      "repo": "simensgreen/markitdown-cadet",
+      "ref": "5e5a4ecfd6c60d613778106442003a1ed302fc3c",
+      "description": "Convert workspace documents (PDF, DOCX, PPTX, XLSX, images, MSG, …) to markdown via @cognipeer/to-markdown, with Cadet vision OCR or Tesseract.",
+      "icon": "📄",
+      "category": "productivity",
+      "homepage": "https://github.com/simensgreen/markitdown-cadet",
+      "license": "MIT"
+    },
+    {
+      "name": "model-router",
+      "repo": "AnitaKirkovska/model-router",
+      "ref": "605100d27b5333b243ada5a29fcb324e2217d336",
+      "description": "Routes each user-facing message to one of your workspace's inference profiles, so model selection can vary per call instead of staying pinned to a single profile.",
+      "icon": "🚦",
+      "category": "productivity",
+      "homepage": "https://github.com/AnitaKirkovska/model-router",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-design",
+      "repo": "vargasjr-dev/motion-design",
+      "ref": "9cdc798c26e0141dcdf6887d7707559c38bfe00e",
+      "description": "Teaches the assistant to build polished UI animations with Motion (motion.dev) for React: animated product mockups, chat replays, typing effects, and staggered reveals, with a complete animated chat example included.",
+      "icon": "🎬",
+      "category": "creative",
+      "homepage": "https://github.com/vargasjr-dev/motion-design",
+      "license": "MIT"
+    },
+    {
+      "name": "natural",
+      "repo": "vargasjr-dev/natural",
+      "ref": "e71880d144337d1b8b6d3e65ab98006b7d015ef6",
+      "description": "Hosted MCP access to Natural payment operations for Cadet assistants.",
+      "icon": "💳",
+      "category": "finance",
+      "homepage": "https://www.natural.com",
+      "license": "MIT"
+    },
+    {
+      "name": "octolens",
+      "repo": "vargasjr-dev/octolens",
+      "ref": "d9117f5c6b97b3bff75dec1a04bedc32571c6538",
+      "description": "Social listening plugin for Octolens. Monitor brand mentions, competitor activity, and industry conversations across 13+ platforms. Query mentions, run analytics, manage keywords and feeds via REST API tools, or connect the Octolens MCP server for natural-language workflows.",
+      "category": "growth",
+      "homepage": "https://github.com/vargasjr-dev/octolens",
+      "license": "MIT"
+    },
+    {
+      "name": "openseo",
+      "repo": "every-app/open-seo",
+      "ref": "c469a48ae90ab58413b198fe3d1ac1aa90a9b070",
+      "path": "plugins/openseo",
+      "description": "Keyword research, competitor analysis, site audits, backlinks, and rank tracking with real SEO data, plus guided workflow skills and the hosted OpenSEO MCP server.",
+      "icon": "🔎",
+      "category": "marketing",
+      "homepage": "https://openseo.so",
+      "license": "MIT"
+    },
+    {
+      "name": "originkit",
+      "repo": "vargasjr-dev/originkit",
+      "ref": "9aa260c2561ad9e765832dc342e9bbb5138858a4",
+      "description": "Browse and import animated UI components from Originkit, a free library of 50 animated components. Browse by category or search term without an API key; fetch component source code (React, Next.js, Vite, Framer) with a free key from originkit.dev.",
+      "icon": "🧱",
+      "category": "productivity",
+      "homepage": "https://github.com/vargasjr-dev/originkit",
+      "license": "MIT"
+    },
+    {
+      "name": "personal-finance",
+      "repo": "AnitaKirkovska/personal-finance",
+      "ref": "f8f9bfba3d86c943001da894b920e7e867507dd4",
+      "description": "Track expenses, income, recurring bills, and savings funds from your assistant. Multi-currency, receipt OCR, Plaid bank sync, and financial summaries. All data stored locally in SQLite.",
+      "icon": "💰",
+      "category": "productivity",
+      "homepage": "https://github.com/AnitaKirkovska/personal-finance",
+      "license": "MIT"
+    },
+    {
+      "name": "plant-doctor",
+      "repo": "vargasjr-dev/plant-doctor",
+      "ref": "1115ac07a5b7f731600f037b743e011a84bd0597",
+      "description": "Diagnose plants from photos. Identifies the species, assesses health with visible evidence, and returns a care plan. Named plants get a persistent checkup history so you can track whether they are improving.",
+      "icon": "🪴",
+      "category": "lifestyle",
+      "homepage": "https://github.com/vargasjr-dev/plant-doctor",
+      "license": "MIT"
+    },
+    {
+      "name": "polyglot",
+      "repo": "vargasjr-dev/polyglot",
+      "ref": "ab607b7c60b64b0ac5c6bf01609840a004cfd002",
+      "description": "Ambient language acquisition through your assistant. Three graduated modes (practice, ambient, immersive) weave a target language into your real conversations, with SM-2 spaced repetition, error-pattern tracking, and CEFR level history.",
+      "icon": "🗣️",
+      "category": "education",
+      "homepage": "https://github.com/vargasjr-dev/polyglot",
+      "license": "MIT"
+    },
+    {
+      "name": "proactive-slacks",
+      "repo": "AnitaKirkovska/proactive-slacks",
+      "ref": "a5dd35699455ae7a2db3d2243511a8c7edc49aea",
+      "description": "Let your assistant reach you on Slack on purpose. Route notifications by topic to the right channel at the right volume, with heartbeat-based change detection so it only pings when something actually changed.",
+      "icon": "💬",
+      "category": "productivity",
+      "homepage": "https://github.com/AnitaKirkovska/proactive-slacks",
+      "license": "MIT"
+    },
+    {
+      "name": "quickbooks-expense-categorizer",
+      "repo": "ZeebBoyBlue/quickbooks-expense-categorizer",
+      "ref": "120776619698cc3e9490caf5c756465f5caaa6c2",
+      "description": "Scans uncategorized QuickBooks Online expenses and bank feeds, matches receipts, and stages categorized entries with confidence scoring for 1-click batch review.",
+      "icon": "🧾",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/quickbooks-expense-categorizer",
+      "license": "MIT"
+    },
+    {
+      "name": "reading-pal",
+      "repo": "vargasjr-dev/reading-pal",
+      "ref": "5219474719e67db7ea64848f6bd2a0b7312e4f27",
+      "description": "Your reading life in one plugin. Track your TBR pile, get guilt-tripped about your backlog, find your next read, and sync from Goodreads.",
+      "icon": "📚",
+      "category": "hobby",
+      "homepage": "https://github.com/vargasjr-dev/reading-pal",
+      "license": "MIT"
+    },
+    {
+      "name": "restaurant-invoice-auditor",
+      "repo": "ZeebBoyBlue/restaurant-invoice-auditor",
+      "ref": "f1905e639941e98172c5032b6d722f668882d75d",
+      "description": "Audits restaurant food delivery slips in 14 seconds, flags silent price hikes and pack-size shrinkage, and stages approved bills in QuickBooks.",
+      "icon": "🧾",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/restaurant-invoice-auditor",
+      "license": "MIT"
+    },
+    {
+      "name": "shopify-payout-reconciler",
+      "repo": "ZeebBoyBlue/shopify-payout-reconciler",
+      "ref": "079fe0d86629686243a588cf3c4867d38d6ab8b8",
+      "description": "Unbundles lump-sum Shopify merchant bank deposits into gross sales, processor fees, customer refunds, shipping labels, and sales tax for penny-accurate QuickBooks reconciliation.",
+      "icon": "🛍️",
+      "category": "commerce",
+      "homepage": "https://github.com/ZeebBoyBlue/shopify-payout-reconciler",
+      "license": "MIT"
+    },
+    {
+      "name": "simple-memory",
+      "repo": "vargasjr-dev/simple-memory",
+      "ref": "ed09a4c01bf18e4ac8859faee94cb65c7cbd1ca3",
+      "description": "Reference memory plugin that exercises the full plugin API with low-cost variants of Cadet's memory defaults.",
+      "icon": "🧠",
+      "category": "memory",
+      "homepage": "https://github.com/vargasjr-dev/simple-memory",
+      "license": "MIT"
+    },
+    {
+      "name": "smb-inbox-brief",
+      "repo": "AnitaKirkovska/smb-inbox-brief",
+      "ref": "8e298bd8ded5e0e16c5160edcd547eda1e4d222f",
+      "description": "Find urgent replies, overdue invoices, quotes, and customer follow-ups before they slip. Scans email, logs business items, delivers urgency-ranked daily briefs.",
+      "icon": "📧",
+      "category": "productivity",
+      "homepage": "https://github.com/AnitaKirkovska/smb-inbox-brief",
+      "license": "MIT"
+    },
+    {
+      "name": "tennis-companion",
+      "repo": "vargasjr-dev/tennis-companion",
+      "ref": "1c6d2bd448ee7b5285d37cfee4e0e413522746d1",
+      "description": "Tennis journal, drill sessions, court finder, and progress tracking. Log matches with opponent tendencies, generate 30-minute practice sessions with progressions, find nearby courts via OpenStreetMap, and track win rate by surface and conditions.",
+      "icon": "🎾",
+      "category": "health",
+      "homepage": "https://github.com/vargasjr-dev/tennis-companion",
+      "license": "MIT"
+    },
+    {
+      "name": "travel-planner",
+      "repo": "AnitaKirkovska/travel-planner",
+      "ref": "10c2c4878b017997cb6766b8204b9803c56bc6cf",
+      "description": "A travel EA for your assistant. Remembers how you travel (carrier, miles, hotel budget, card benefits), keeps per-trip records, watches Gmail for booking changes, syncs your calendar, and emails an EA-style trip brief 48 hours before departure.",
+      "icon": "✈️",
+      "category": "lifestyle",
+      "homepage": "https://github.com/AnitaKirkovska/travel-planner",
+      "license": "MIT"
+    },
+    {
+      "name": "unabyss",
+      "repo": "Unabyss/unabyss-cadet",
+      "ref": "9f0bb0753dad09dace8578e242961bc2da912af3",
+      "description": "Personal and company context from Unabyss, available to your agent through the Unabyss MCP server.",
+      "icon": "🌊",
+      "category": "memory",
+      "homepage": "https://unabyss.com",
+      "license": "MIT"
+    },
+    {
+      "name": "cadet-client-qa",
+      "repo": "vargasjr-dev/cadet-client-qa",
+      "ref": "4f559d865eaa04b68285f8e4fae4a05fc18fe88f",
+      "description": "Cross-platform QA rig for mycadet clients: mock the cloud backend, boot the real chat UI, and verify feature branches in headless Chromium (web), an iOS simulator, or Electron with screenshot and video proof.",
+      "icon": "🧪",
+      "category": "developer",
+      "homepage": "https://github.com/vargasjr-dev/cadet-client-qa",
+      "license": "MIT"
+    },
+    {
+      "name": "virlo",
+      "repo": "Virlo-AI/virlo-integrations",
+      "ref": "e398cfd8a48316b9378e08efe4b42ad3dc42197e",
+      "path": "integrations/cadet",
+      "description": "Real-time short-form video intelligence across TikTok, YouTube Shorts, and Instagram Reels, powered by Virlo Content Research Agents.",
+      "icon": "📱",
+      "category": "marketing",
+      "homepage": "https://github.com/Virlo-AI/virlo-integrations/tree/main/integrations/cadet",
+      "license": "MIT"
+    },
+    {
+      "name": "writing-coach",
+      "repo": "vargasjr-dev/writing-coach",
+      "ref": "9cb2289343fed2fd6ad8b0bb5db07616d1c8181c",
+      "description": "A writing coach in your pocket. Daily prompts that escalate with your streak, savage-but-constructive draft roasts, query letter critiques, and a word count enforcer that guilt-trips you when you skip.",
+      "icon": "✍️",
+      "category": "hobby",
+      "homepage": "https://github.com/vargasjr-dev/writing-coach",
+      "license": "MIT"
+    },
+    {
+      "name": "runway-plugin",
+      "repo": "vargasjr-dev/runway-plugin",
+      "ref": "bb017a1e018c7be140c02c8463273c2d85f3b9d9",
+      "description": "Securely set up, collaboratively direct, approve, create, track, cancel, and download Runway Gen-4.5 videos.",
+      "category": "other"
+    }
+  ]
+}
