@@ -1,4 +1,4 @@
-import { CadetAssistant } from "../assistant/[[...slug]]/cadet-assistant";
+import { CadetAssistant } from "@/components/cadet-assistant";
 
 export default function AccountPage() {
   // The same embedded shell as /admin/assistant — react-router's basename
