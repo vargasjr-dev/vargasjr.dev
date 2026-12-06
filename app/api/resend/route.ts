@@ -179,7 +179,9 @@ async function forwardEmail(
   // back at them — the trail shows where it landed, replies go to them.
   const from = `${displayName(originalFrom)} via ${to} <${to}>`;
   const trail = `[${to}]`;
-  const trailedSubject = subject.startsWith(trail) ? subject : `${trail} ${subject}`;
+  const trailedSubject = subject.startsWith(trail)
+    ? subject
+    : `${trail} ${subject}`;
   const body = html ? { html } : { text: plainText || "(content unavailable)" };
 
   const res = await fetch("https://api.resend.com/emails", {
